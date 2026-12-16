@@ -18,9 +18,13 @@ the kernel's, and the extensions do nothing in the kernel's environment.
 | [jupyterlab-r-notifications](https://github.com/r-jupyter/jupyterlab-r-notifications) | Notifications from R | [jupyter.notifications](https://github.com/r-jupyter/jupyter.notifications) |
 | [jupyterlab-r-statusbar](https://github.com/r-jupyter/jupyterlab-r-statusbar) | Items in the status bar from R | [jupyter.statusbar](https://github.com/r-jupyter/jupyter.statusbar) |
 
-[jupyterlab-r-htmlwidget](https://github.com/r-jupyter/jupyterlab-r-htmlwidget)
-joins them once it implements its new design
-([r-jupyter/roadmap#14](https://github.com/r-jupyter/roadmap/issues/14)).
+Two more join them once their R packages implement their new designs:
+
+- [jupyterlab-r-htmlwidget](https://github.com/r-jupyter/jupyterlab-r-htmlwidget),
+  for existing htmlwidgets, live and interactive
+  ([r-jupyter/roadmap#14](https://github.com/r-jupyter/roadmap/issues/14));
+- ipywidgets' own frontend, for Jupyter widgets from R with jupyter.widgets
+  ([r-jupyter/roadmap#13](https://github.com/r-jupyter/roadmap/issues/13)).
 
 The R side is the R package [jupyter](https://github.com/r-jupyter/jupyter),
 where the kernel runs:
