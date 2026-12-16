@@ -26,7 +26,6 @@ dependencies = [
     "jupyterlab>=4,<5",
     "jupyterlab-frontend-capabilities",
     "jupyterlab-r-errors",
-    "jupyterlab-r-htmlwidget",
     "jupyterlab-r-notifications",
     "jupyterlab-r-statusbar",
 ]

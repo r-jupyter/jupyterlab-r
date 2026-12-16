@@ -15,9 +15,12 @@ the kernel's, and the extensions do nothing in the kernel's environment.
 | --- | --- | --- |
 | [jupyterlab-frontend-capabilities](https://github.com/r-jupyter/jupyterlab-frontend-capabilities) | Tells the kernel which extensions are installed | [hera](https://github.com/r-jupyter/hera) |
 | [jupyterlab-r-errors](https://github.com/r-jupyter/jupyterlab-r-errors) | R errors as panels, with their backtrace | none: in xeus-r |
-| [jupyterlab-r-htmlwidget](https://github.com/r-jupyter/jupyterlab-r-htmlwidget) | Live HTML widgets | [jupyter.htmlwidgets](https://github.com/r-jupyter/jupyter.htmlwidgets) |
 | [jupyterlab-r-notifications](https://github.com/r-jupyter/jupyterlab-r-notifications) | Notifications from R | [jupyter.notifications](https://github.com/r-jupyter/jupyter.notifications) |
 | [jupyterlab-r-statusbar](https://github.com/r-jupyter/jupyterlab-r-statusbar) | Items in the status bar from R | [jupyter.statusbar](https://github.com/r-jupyter/jupyter.statusbar) |
+
+[jupyterlab-r-htmlwidget](https://github.com/r-jupyter/jupyterlab-r-htmlwidget)
+joins them once it implements its new design
+([r-jupyter/roadmap#14](https://github.com/r-jupyter/roadmap/issues/14)).
 
 The R side is the R package [jupyter](https://github.com/r-jupyter/jupyter),
 where the kernel runs:
