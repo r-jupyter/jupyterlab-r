@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jupyterlab-r"
+version = "0.1.0.dev0"
+description = "The JupyterLab extensions of r-jupyter, for R in the xeus-r kernel, in one package"
+readme = "README.md"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [{ name = "Romain François" }]
+requires-python = ">=3.11"
+keywords = ["jupyter", "jupyterlab", "jupyterlab-extension", "r", "xeus-r"]
+classifiers = [
+    "Framework :: Jupyter",
+    "Framework :: Jupyter :: JupyterLab",
+    "Framework :: Jupyter :: JupyterLab :: 4",
+    "Framework :: Jupyter :: JupyterLab :: Extensions",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: R",
+]
+# The extensions, and the plugin through which they tell the kernel that
+# they are installed. Keep this list and the README's table in step.
+dependencies = [
+    "jupyterlab>=4,<5",
+    "jupyterlab-frontend-capabilities",
+    "jupyterlab-r-errors",
+    "jupyterlab-r-notifications",
+    "jupyterlab-r-statusbar",
+]
+
+[project.urls]
+Homepage = "https://github.com/r-jupyter/jupyterlab-r"
+Issues = "https://github.com/r-jupyter/jupyterlab-r/issues"
+
+# A metapackage: no code, only dependencies.
+[tool.hatch.build.targets.wheel]
+bypass-selection = true
+
+[tool.hatch.build.targets.sdist]
+exclude = [".github"]
