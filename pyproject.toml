@@ -20,11 +20,9 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: R",
 ]
-# The extensions, and the plugin through which they tell the kernel that
-# they are installed. Keep this list and the README's table in step.
+# The extensions. Keep this list and the README's table in step.
 dependencies = [
     "jupyterlab>=4,<5",
-    "jupyterlab-frontend-capabilities",
     "jupyterlab-r-errors",
     "jupyterlab-r-notifications",
     "jupyterlab-r-statusbar",
